@@ -1,0 +1,15 @@
+# 密钥（含真实 key，绝不提交）
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 数据与模型（体积大、可重新生成）
+data/
+models/*.pkl
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+.DS_Store
